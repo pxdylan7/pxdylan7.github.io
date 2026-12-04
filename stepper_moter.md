@@ -67,3 +67,15 @@ Matthew and Cecilia helped build it
 
 ## Use-Case Reflection
 **Problem it solves:** It lets the scanner point the sensor in exact directions.
+
+## Project Plan & Progress
+
+### Overall plan
+We're building a 3D scanner. A distance sensor sits on two stepper motors, one turns it left and right, the other tilts it up and down. Each reading combines two angles and a distance, which gives one point in 3D. Put all the points together and you get a 3D map.
+
+### Where we are now
+The first motor works. It turns a full rotation, stops, and turns back. We also learned how to set the current limit and power the driver safely.
+
+### Next steps
+- **Next class:** add the second motor with its own A4988 driver, mount it to tilt the sensor, and test that both motors move.
+- **The class after:** attach the sensor, combine the code, and fine-tune the whole build so it scans smoothly and accurately.
