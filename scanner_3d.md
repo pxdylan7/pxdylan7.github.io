@@ -1,4 +1,4 @@
-# Unit 2: Building a 3D Scanner
+# Unit 5: Building a 3D Scanner
 
 ## Overview
 For Unit 2, my group built a simple 3D scanner. It uses two stepper motors and an IR distance sensor. The bottom motor turns the sensor left and right, and the top motor tilts it up and down. The sensor measures how far away things are at each spot, and our Python program turns those measurements into a 3D dot plot. My main job was the Python code.
