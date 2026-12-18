@@ -27,13 +27,13 @@ Getting the Python program to connect to the Arduino was harder than I expected.
 
 Another problem was that our first 3D plot came out as perfect half circles. It looked cool, but it was wrong. The bottom motor wasn't actually moving, so the sensor kept measuring the same spot. That happened because one of our driver boards was broken, and our group spent a lot of time rewiring and changing code before we figured that out.
 
-[Add one moment where you personally were stuck and how it felt]
+A moment where I felt stuck was when our second motor would not move. It took a while to make it move but I ended up learing a lot during this situation. Specfically, problem solving skills, seeking out to others for help, and identifying specfic issues.
 
 ## Where we ended up
 The scanner works from start to finish. Both motors move, the sensor takes readings, and the Python program makes a 3D plot. It's not perfect: it's slow, the scans aren't very detailed, and the sensor can only see up to about 80 cm.
 
 ## Final build
-[Drag your final photo here]
+<img width="4284" height="5712" alt="IMG_4612" src="https://github.com/user-attachments/assets/00afe28b-af4d-4ce4-bf99-04d26aa6d3e4" />
 
 <details>
 <summary>Arduino code (written by AI)</summary>
@@ -256,10 +256,10 @@ plt.show()
 - AI: Claude (made by Anthropic)
 
 We used AI to write the Arduino code and to finish the Python code. It filled in the math that turns the readings into 3D points, fixed a couple of bugs in the template, and changed the plot from 2D to 3D. It also helped us with the Terminal commands for installing the libraries and finding the port. AI also helped write this journal entry.
-[Add: was AI helpful, frustrating, or both for you?]
+AI was very helpful as it gave us a source of support while still learning what we are actually doing. 
 
 ## Groupwork discussion
 Matthew, Cecilia and I were in a group. Matthew built the scanner and did the Arduino code. Cecilia managed the wires and got the equipment and parts. I was in charge of the Python code, and I also helped build the motor setup.
 
 ## Classroom community
-[Add: did you help anyone or get help from anyone outside the group?]
+We got some help from Johnny and Bruce, and also me and Matthew helped Eli's group with some ideas and answered some simple questions they had. 
